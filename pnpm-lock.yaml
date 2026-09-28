@@ -651,6 +651,9 @@ importers:
         specifier: ^3.23.8
         version: 3.25.76
     devDependencies:
+      typescript:
+        specifier: ^5.4.5
+        version: 5.9.3
       vitest:
         specifier: ^3.2.6
         version: 3.2.7(@types/node@20.19.25)(jiti@2.6.1)(jsdom@26.1.0(supports-color@8.1.1))(lightningcss@1.32.0)(msw@2.14.6(@types/node@20.19.25)(typescript@5.9.3))(supports-color@8.1.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
