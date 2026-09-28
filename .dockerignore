@@ -25,3 +25,13 @@ temp
 docker-compose*.yml
 Dockerfile
 .dockerignore
+.pnpm-store
+.integration-sources
+.tools
+.cxpak
+.agents
+.assistant
+.claude
+.codex
+.github
+.pytest_cache
