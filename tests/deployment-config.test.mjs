@@ -197,7 +197,11 @@ test("workspace installs generate the backend Prisma client explicitly", () => {
   );
   assert.equal(
     backendPackage.scripts["prisma:generate"],
-    "prisma generate --schema prisma/schema.prisma",
+    "node ../../scripts/update-prisma-hash.mjs",
+  );
+  assert.match(
+    read("scripts/update-prisma-hash.mjs"),
+    /prisma generate --schema prisma\/schema\.prisma/,
   );
   assert.equal(backendPackage.scripts.prebuild, "pnpm run prisma:generate");
   assert.equal(backendPackage.scripts.pretypecheck, "pnpm run prisma:generate");
